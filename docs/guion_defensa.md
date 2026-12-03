@@ -13,3 +13,8 @@ El árbol ofrece F1 macro CV 0,964 y una brecha de accuracy train/validación de
 ## Demostración
 
 Abro el notebook para mostrar cómo se generan y exploran los escenarios, cómo se comparan los modelos y cómo se reserva el conjunto de prueba. Después enseño la calculadora ejecutándose localmente: el motor calcula el precio y el clasificador orienta sobre la viabilidad del horario. La demo pública enlazada en el README es una versión anterior y no contiene esa salida ML.
+
+
+## Demostración
+
+Abro el notebook para mostrar cómo se generan y exploran los escenarios, cómo se comparan los modelos y cómo se reserva el conjunto de prueba. Después enseño la calculadora ejecutándose localmente: el motor calcula el precio y el clasificador orienta sobre la viabilidad del horario. La demo pública enlazada en el README es una versión anterior y no contiene esa salida ML.
