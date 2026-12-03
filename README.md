@@ -28,7 +28,7 @@ La entrega reconstruye de forma académica la aplicación de clasificación al p
 - `presentaciones/`: presentación de negocio y presentación técnica.
 - `docs/`: alcance, definición de clases, procedencia, criterios y guion de defensa.
 
-Se comparan regresión logística, árbol de decisión y Random Forest. El Random Forest se ajusta mediante validación cruzada estratificada de cinco particiones. La selección se hace con F1 macro en entrenamiento; la prueba final queda reservada. La brecha de accuracy entre entrenamiento y validación del árbol seleccionado es de **2,53 puntos porcentuales**, menor que el límite de 5 pp definido para esta práctica.
+Se comparan regresión logística, árbol de decisión y Random Forest. El Random Forest se ajusta mediante validación cruzada estratificada de cinco particiones. La selección se hace con F1 macro en entrenamiento; la prueba final queda reservada. La brecha de accuracy entre entrenamiento y validación del árbol seleccionado es de **2,67 puntos porcentuales**, menor que el límite de 5 pp definido para esta práctica. En la prueba final obtuvo accuracy **0,981** y F1 macro **0,9805**.
 
 Guía rápida adicional: [`docs/guia_entrega_proyecto_viii.md`](docs/guia_entrega_proyecto_viii.md).
 
