@@ -6,6 +6,7 @@
 
 **Caso aplicado:** clasificación de viabilidad temporal para sesiones fotográficas.  
 **Autor:** Eddy Santana Batista  
+**Modalidad:** Trabajo individual  
 **Producto:** «Fotógrafos Magníficos»  
 **Módulo:** Machine Learning supervisado · Factoría F5  
 **Datos:** escenarios sintéticos reproducibles; no se usan clientes ni reservas reales.
@@ -54,7 +55,7 @@ Si `py` no se reconoce, usa `python` en el primer comando. No pegues el texto de
 
 El repositorio de referencia del ejercicio es [DA-project-classification](https://github.com/Factoria-F5-madrid/DA-project-classification); **no es el repositorio de entrega de Eddy**. El repositorio propio del Proyecto VIII y su URL pública deben añadirse aquí después de crearlos en `Bootcamp-DA-P3` y subir esta carpeta. No reutilices la URL del Proyecto IX.
 
-La plataforma del aula también puede pedir la presentación, integrantes/reparto y un enlace de organización tipo Trello. Completa esos datos solo con información real del equipo y entrega el enlace del nuevo repositorio VIII.
+La entrega es individual. En el aula, presenta la URL del [repositorio del Proyecto VIII](https://github.com/EddySantanaBootcamp3/proyecto-viii-problema-de-clasificacion-fotografos-magnificos) y adjunta las presentaciones que solicite el profesor.
 
 ## Límites de la demo
 
