@@ -8,8 +8,8 @@
 | Brecha de sobreajuste inferior a 5 pp | Cumple en la simulación | Accuracy train-validación: 2,53 pp para el árbol seleccionado. |
 | Comparación, CV y búsqueda de hiperparámetros | Preparado | Regresión logística, árbol y Random Forest; GridSearchCV de cinco folds para el Random Forest. |
 | Informe técnico y análisis de errores | Preparado | Métricas, matriz de confusión, curva ROC e importancia de variables. |
+| Modalidad de entrega | Individual | Autor: Eddy Santana Batista. |
 | Presentaciones | Preparadas | PDFs de negocio y técnica en `presentaciones/`. |
 | Datos reales/feedback para reentrenar | Pendiente y fuera de alcance | Requiere consentimiento y etiquetas confirmadas por el profesional; no se guardan etiquetas de usuarios. |
-| Repositorio propio VIII en organización y envío al aula | Pendiente | Crear/subir a `Bootcamp-DA-P3`, verificar acceso docente y entregar esa URL. No usar la URL de P9. |
-| Integrantes y enlace de equipo/Trello | Pendiente de datos del grupo | Completar con nombres y enlace reales, si el aula lo solicita. |
+| Repositorio individual VIII y envío al aula | Publicado | Repositorio público: [https://github.com/EddySantanaBootcamp3/proyecto-viii-problema-de-clasificacion-fotografos-magnificos](https://github.com/EddySantanaBootcamp3/proyecto-viii-problema-de-clasificacion-fotografos-magnificos); entregar esta URL en el aula. |
 | Despliegue público actualizado, Docker y pruebas unitarias | No incluidos | No se presentan como funciones terminadas. La demo pública del README es anterior al clasificador. |
