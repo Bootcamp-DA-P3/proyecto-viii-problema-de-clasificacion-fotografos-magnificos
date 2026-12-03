@@ -1,0 +1,4 @@
+modelo,accuracy_entrenamiento,accuracy_validacion,diferencia_abs_pp,f1_macro_cv_media,f1_macro_cv_desv,mejor_configuracion
+Árbol de decisión,1.00000,0.97333,2.66667,0.96526,0.00528,parámetros base
+Random Forest ajustado,0.90571,0.89000,1.57143,0.89225,,"{""max_depth"": 7, ""min_samples_leaf"": 5, ""n_estimators"": 100}"
+Regresión logística,0.82700,0.82933,0.23333,0.82057,0.00829,parámetros base

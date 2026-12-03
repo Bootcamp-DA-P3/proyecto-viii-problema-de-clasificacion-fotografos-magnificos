@@ -1,0 +1,51 @@
+{
+  "problema": "Clasificación binaria de viabilidad de la planificación",
+  "clase_positiva": "Viable",
+  "unidad_analisis": "configuración sintética de sesión",
+  "n_escenarios": 10000,
+  "version_scikit_learn": "1.9.1",
+  "semilla": 42,
+  "split_porcentaje": {
+    "entrenamiento": 70,
+    "validacion": 15,
+    "prueba": 15
+  },
+  "cv": "StratifiedKFold de 5 particiones sobre entrenamiento",
+  "modelo_seleccionado": "Árbol de decisión",
+  "mejor_configuracion_random_forest": {
+    "max_depth": 7,
+    "min_samples_leaf": 5,
+    "n_estimators": 100
+  },
+  "f1_macro_cv_random_forest": 0.8922482376037065,
+  "accuracy_entrenamiento": 1.0,
+  "accuracy_validacion": 0.9733333333333334,
+  "diferencia_entrenamiento_validacion_pp": 2.6666666666666616,
+  "criterio_overfitting_menor_5pp": true,
+  "metricas_prueba": {
+    "accuracy": 0.9813333333333333,
+    "precision_macro": 0.9796713356372115,
+    "recall_macro": 0.9813428043311945,
+    "f1_macro": 0.9804892188998149,
+    "roc_auc": 0.9813428043311945
+  },
+  "distribucion_clases": {
+    "Viable": 6060,
+    "Requiere ajuste": 3940
+  },
+  "variables": [
+    "horas_sesion",
+    "looks_totales",
+    "fotos_solicitadas",
+    "horas_estudio",
+    "maquillajes_totales",
+    "termina_en_playa",
+    "dia_del_ano",
+    "dia_semana"
+  ],
+  "etiquetas": {
+    "Requiere ajuste": 0,
+    "Viable": 1
+  },
+  "nota": "Evaluación de escenarios sintéticos etiquetados con las reglas del simulador; no mide conducta ni demanda real."
+}
