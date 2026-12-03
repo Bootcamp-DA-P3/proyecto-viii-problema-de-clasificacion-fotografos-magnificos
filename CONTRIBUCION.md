@@ -6,4 +6,4 @@ El concepto de la calculadora, el catálogo simulado y las decisiones del servic
 
 La tabla de clasificación se generó por código a partir del catálogo de prueba y de la salida de viabilidad del motor. No es una base de clientes. El análisis se reconstruye para explicar cómo aplicar clasificación supervisada a la calculadora existente.
 
-Se utilizó asistencia de IA para estructurar documentación y código de análisis. El responsable debe revisar, ejecutar y poder explicar el resultado antes de la exposición. El enunciado de Proyecto VIII indica trabajo grupal: los integrantes, reparto de tareas y enlace de organización deben completarse con datos reales del equipo antes de entregar.
+Se utilizó asistencia de IA para estructurar documentación y código de análisis. El responsable debe revisar, ejecutar y poder explicar el resultado antes de la exposición. La entrega se presenta de forma individual por Eddy Santana Batista. No se atribuye trabajo ni decisiones a integrantes de un grupo.
