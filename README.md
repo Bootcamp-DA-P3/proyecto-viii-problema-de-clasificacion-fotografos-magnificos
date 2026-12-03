@@ -53,7 +53,9 @@ Si `py` no se reconoce, usa `python` en el primer comando. No pegues el texto de
 
 ## Repositorio y entrega académica
 
-El repositorio de referencia del ejercicio es [DA-project-classification](https://github.com/Factoria-F5-madrid/DA-project-classification); **no es el repositorio de entrega de Eddy**. El repositorio propio del Proyecto VIII y su URL pública deben añadirse aquí después de crearlos en `Bootcamp-DA-P3` y subir esta carpeta. No reutilices la URL del Proyecto IX.
+**Repositorio individual de entrega:** [Proyecto VIII · Problema de clasificación](https://github.com/EddySantanaBootcamp3/proyecto-viii-problema-de-clasificacion-fotografos-magnificos).
+
+El repositorio de referencia del ejercicio es [DA-project-classification](https://github.com/Factoria-F5-madrid/DA-project-classification); no es el repositorio de entrega.
 
 La entrega es individual. En el aula, presenta la URL del [repositorio del Proyecto VIII](https://github.com/EddySantanaBootcamp3/proyecto-viii-problema-de-clasificacion-fotografos-magnificos) y adjunta las presentaciones que solicite el profesor.
 
